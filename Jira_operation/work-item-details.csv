@@ -1,0 +1,20 @@
+issue_key,issue_priority,issue_type,issue_summary
+GG-1,Medium,Epic,Database & Domain
+GG-10,High,Story,Implement service interface and custom exceptions
+GG-11,High,Story,Register departments users and models
+GG-12,High,Story,Manage prompts lifecycle and tags
+GG-13,High,Story,Implement budget and usage calculation with approvals
+GG-14,High,Story,Implement violation handling and SQL transaction
+GG-15,High,Story,Implement MongoDB logs and aggregation
+GG-16,High,Story,Build console menu and validation
+GG-17,High,Story,Test business rules reports and exceptions
+GG-18,High,Story,Verify databases and demo scenarios on local machine
+GG-19,Medium,Story,Complete README and submission evidence
+GG-2,Medium,Epic,Business Logic & Data Access
+GG-3,Medium,Epic,Application & Delivery
+GG-4,High,Story,Create layered project and Git repository
+GG-5,High,Story,Design ER diagram and relational tables
+GG-6,High,Story,Create SQL schema and sample data
+GG-7,Medium,Story,Write three SQL reports and monthly cost view
+GG-8,Medium,Story,Create eight entity classes with properties
+GG-9,High,Story,Configure SQL Server and MongoDB connectivity
