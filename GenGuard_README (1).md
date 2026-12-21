@@ -154,9 +154,9 @@ GenGuard/
 │   ├── __init__.py
 │   └── main_module.py
 ├── sql/
-│   ├── 01_tables.sql
-│   ├── 02_sample_data.sql
-│   └── 03_reports.sql
+│   ├── tables.sql
+│   ├── sample_data.sql
+│   └── reports.sql
 ├── tests/
 │   ├── __init__.py
 │   └── test_genguard.py
@@ -166,10 +166,8 @@ GenGuard/
 │   ├── JIRA_GUIDE.md
 │   ├── jira_backlog.csv
 │   └── test_results.txt
-├── Jira_Operation/ (separate submission folder)
 ├── .gitignore
 ├── requirements.txt
-└── README.md
 ```
 
 The main application is intentionally console-based and does not require a web server, frontend, AI API key or model installation.
